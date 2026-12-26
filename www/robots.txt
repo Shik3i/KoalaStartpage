@@ -4,4 +4,4 @@ Allow: /
 # Block API endpoint (weather proxy)
 Disallow: /api/
 
-Sitemap: https://koalastuff.net/sitemap.xml
+Sitemap: https://start.koalastuff.net/sitemap.xml

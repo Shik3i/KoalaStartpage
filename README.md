@@ -42,7 +42,7 @@ I run multiple self-hosted services (KoalaSync, KoalaWeb, Docker containers, Tai
 **What makes this different:**
 
 - **Zero external requests** after first load — no Google Fonts, no CDN-hosted JS, no third-party telemetry.
-- **Compiled to pure static files** — deploy with a single `git pull`; no Node.js or npm required on the server.
+- **Compiled to pure static files** — `www/` is the deploy artifact; no Node.js or npm required on the server.
 - **Built for Tailscale users** — direct links to internal private infrastructure (Dockge, Grafana, Unraid).
 - **Actually fast** — all CSS is purged, all JS is minified, fonts are locally subsetted. Lighthouse scores 100/100.
 
@@ -58,7 +58,7 @@ I run multiple self-hosted services (KoalaSync, KoalaWeb, Docker containers, Tai
 - **Bilingual i18n** — Toggle between German and English on the fly, persisted across sessions.
 
 ### 📊 Data & Monitoring
-- **GitHub Release & Package Tracker** — Fetches latest releases or Docker container tags via the GitHub API with a 2-hour `localStorage` cache to respect rate limits.
+- **GitHub Release & Package Tracker** — Reads a pre-built `www/releases.json` feed (refreshed by the `Update releases feed` workflow and the browser falls back to the GitHub API) with a 2-hour `localStorage` cache.
 - **Live Weather** — Current conditions and 3-day forecast für Hannover, proxied through Caddy to the privacy-friendly Open-Meteo API (no client IP leaks).
 - **Live Clock & Dynamic Greeting** — Seconds-precision ticking clock with time-based greeting, fully translated (DE/EN).
 

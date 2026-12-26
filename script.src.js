@@ -42,8 +42,6 @@ const translations = {
     link_news: 'News',
     link_wordle: 'Wordle',
     link_colorsync: 'Color Sync',
-    link_lotto: 'Lotto',
-    link_scratchcards: 'Rubbellose',
     releases_loading: 'Lade Releases…',
     releases_error: 'Fehler beim Laden der Releases.',
     releases_none: 'Kein Release',
@@ -68,8 +66,6 @@ const translations = {
     tooltip_news: 'KoalaWeb News — Aktuelle Nachrichten',
     tooltip_wordle: 'KoalaWeb Wordle — Das tägliche Worträtsel',
     tooltip_colorsync: 'KoalaWeb Color Sync — Farbpaletten-Generator',
-    tooltip_lotto: 'KoalaWeb Lotto — Glückszahlen-Generator',
-    tooltip_scratchcards: 'KoalaWeb Rubbellose — Virtueller Rubbelspaß',
     tooltip_github: 'GitHub-Profil von Shik3i besuchen',
     tooltip_uptime: 'Status-Seite der Websites anzeigen',
     tooltip_sync: 'KoalaSync-App öffnen',
@@ -92,7 +88,6 @@ const translations = {
     tooltip_unraid: 'Unraid Web-Oberfläche öffnen',
     tooltip_cstore: 'Im Chrome Web Store ansehen',
     tooltip_addons: 'Als Firefox-Addon ansehen',
-    tooltip_cubetimer: 'KoalaWeb Cube Timer — Speedcubing-Stoppuhr',
     tooltip_coming_soon: 'Veröffentlichung erfolgt bald',
     btn_design: 'Design',
     theme_midnight: 'Midnight Aurora',
@@ -133,8 +128,6 @@ const translations = {
     link_news: 'News',
     link_wordle: 'Wordle',
     link_colorsync: 'Color Sync',
-    link_lotto: 'Lotto',
-    link_scratchcards: 'Scratchcards',
     releases_loading: 'Loading releases…',
     releases_error: 'Failed to load releases.',
     releases_none: 'No release',
@@ -159,8 +152,6 @@ const translations = {
     tooltip_news: 'KoalaWeb News — Daily News Feed',
     tooltip_wordle: 'KoalaWeb Wordle — Daily Word Puzzle',
     tooltip_colorsync: 'KoalaWeb Color Sync — Color Palette Generator',
-    tooltip_lotto: 'KoalaWeb Lotto — Lucky Numbers Generator',
-    tooltip_scratchcards: 'KoalaWeb Scratchcards — Virtual Scratchcards',
     tooltip_github: 'Visit Shik3i\'s GitHub profile',
     tooltip_uptime: 'View websites status page',
     tooltip_sync: 'Open KoalaSync app',
@@ -183,7 +174,6 @@ const translations = {
     tooltip_unraid: 'Open Unraid Web Interface',
     tooltip_cstore: 'View in Chrome Web Store',
     tooltip_addons: 'View in Firefox Add-ons',
-    tooltip_cubetimer: 'KoalaWeb Cube Timer — Speedcubing Stopwatch',
     tooltip_coming_soon: 'Release coming soon',
     btn_design: 'Design',
     theme_midnight: 'Midnight Aurora',
@@ -425,20 +415,19 @@ const repositories = [
   { repo: 'Shik3i/KoalaClicker',        displayName: 'KoalaClicker' },
   { repo: 'Shik3i/KoalaBye',            displayName: 'KoalaBye' },
   { repo: 'Shik3i/FlyffUniverseHelper', displayName: 'KoalaFlyff' },
-  { repo: 'Shik3i/Antigrav',            displayName: 'KoalaWeb', type: 'package' },
-  { repo: 'Shik3i/KoalaSnippets',       displayName: 'KoalaSnippets', type: 'package' },
+  { repo: 'Shik3i/Antigrav',            displayName: 'KoalaWeb', type: 'tags' },
+  { repo: 'Shik3i/KoalaSnippets',       displayName: 'KoalaSnippets', type: 'tags' },
   { repo: 'Shik3i/KoalaStartpage',      displayName: 'KoalaStartpage' },
   { repo: 'Shik3i/KoalaCookies',        displayName: 'KoalaCookies' },
-  { repo: 'Shik3i/KoalaData',           displayName: 'KoalaData', type: 'package' },
+  { repo: 'Shik3i/KoalaData',           displayName: 'KoalaData', type: 'tags' },
   { repo: 'Shik3i/KoalaEdit',           displayName: 'KoalaEdit', type: 'commit' },
   { repo: 'Shik3i/KoalaFinance',        displayName: 'KoalaFinance', type: 'commit' },
-  { repo: 'Shik3i/KoalaFi',             displayName: 'KoalaFi', type: 'package' },
+  { repo: 'Shik3i/KoalaFi',             displayName: 'KoalaFi', type: 'tags' },
   { repo: 'Shik3i/KoalaNotes',          displayName: 'KoalaNotes', type: 'commit' },
   { repo: 'Shik3i/KoalaParty',          displayName: 'KoalaParty' },
   { repo: 'Shik3i/KoalaPull',           displayName: 'KoalaPull' },
-  { repo: 'Shik3i/KoalaNews',           displayName: 'KoalaNews', type: 'package', pkgOverride: 'koalanews%2Fkoalanews-website' },
+  { repo: 'Shik3i/KoalaNews',           displayName: 'KoalaNews', type: 'tags', pkgOverride: 'koalanews%2Fkoalanews-website' },
   { repo: 'Shik3i/KoalaLanding',        displayName: 'KoalaLanding', type: 'commit' },
-  { repo: 'Shik3i/KoalaShare',          displayName: 'KoalaShare', type: 'commit' },
   { repo: 'Shik3i/KoalaShip',           displayName: 'KoalaShip', type: 'commit' },
   { repo: 'Shik3i/KoalaSnap',           displayName: 'KoalaSnap', type: 'commit' },
   { repo: 'Shik3i/KoalaSound',          displayName: 'KoalaSound' },
@@ -446,9 +435,20 @@ const repositories = [
   { repo: 'Shik3i/KoalaTrade',          displayName: 'KoalaTrade', type: 'commit' },
   { repo: 'Shik3i/KoalaTranslate',      displayName: 'KoalaTranslate', type: 'commit' },
   { repo: 'Shik3i/KoalaWorld',          displayName: 'KoalaWorld', type: 'commit' },
+  { repo: 'Shik3i/KoalaChat', displayName: 'KoalaChat' },
+  { repo: 'Shik3i/KoalaShelf', displayName: 'KoalaShelf' },
+  { repo: 'Shik3i/KoalaCast', displayName: 'KoalaCast' },
+  { repo: 'Shik3i/KoalaShot', displayName: 'KoalaShot' },
+  { repo: 'Shik3i/KoalaGithub', displayName: 'KoalaGithub' },
+  { repo: 'Shik3i/KoalaPet', displayName: 'KoalaPet', type: 'commit' },
+  { repo: 'Shik3i/KoalaWoW', displayName: 'KoalaWoW', type: 'commit' },
+  { repo: 'Shik3i/KoalaBattle', displayName: 'KoalaBattle', type: 'commit' },
+  { repo: 'Shik3i/KoalaMusic', displayName: 'KoalaMusic', type: 'commit' },
+  { repo: 'Shik3i/KoalaSand', displayName: 'KoalaSand', type: 'commit' },
+  { repo: 'Shik3i/KoalaSandPaper', displayName: 'KoalaSandPaper', type: 'commit' },
 ];
 
-const CACHE_KEY = 'koala-releases-cache-v8';
+const CACHE_KEY = 'koala-releases-cache-v9';
 const CACHE_TTL = 2 * 60 * 60 * 1000; // 2 hours (safeguards against GitHub API rate-limiting)
 
 async function fetchGitHubReleases() {
@@ -475,6 +475,27 @@ async function fetchGitHubReleases() {
     }
   } catch (e) { /* ignore corrupt cache */ }
 
+  // Prefer the pre-built feed (one same-origin request, no GitHub rate limit).
+  try {
+    const feedRes = await fetch('/releases.json', { cache: 'no-cache' });
+    if (feedRes.ok) {
+      const feed = await feedRes.json();
+      if (Array.isArray(feed) && feed.length > 0) {
+        const releases = feed.map(r => ({ ...r, date: r.date ? new Date(r.date) : null }));
+        releases.sort((a, b) => {
+          if (a.date && b.date) return b.date - a.date;
+          if (a.date) return -1;
+          if (b.date) return 1;
+          return 0;
+        });
+        cachedReleases = releases;
+        storage.setItem(CACHE_KEY, JSON.stringify({ timestamp: Date.now(), data: releases }));
+        renderReleases(releases, container);
+        return;
+      }
+    }
+  } catch (e) { /* fall back to the GitHub API below */ }
+
   // Show skeleton loaders
   container.innerHTML = Array(repositories.length).fill(0).map(() => `
     <div class="flex items-center justify-between p-3 rounded-xl mb-2">
@@ -491,7 +512,7 @@ async function fetchGitHubReleases() {
 
   try {
     const releases = await Promise.all(repositories.map(async (item) => {
-      const isPackage = item.type === 'package';
+      const isPackage = item.type === 'tags';
       const isCommit = item.type === 'commit';
       const owner = item.repo.split('/')[0];
       const repoName = item.repo.split('/')[1];

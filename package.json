@@ -1,13 +1,14 @@
 {
   "name": "koala-startpage",
-  "version": "1.0.0",
+  "version": "1.14.0",
   "description": "Security and performance optimized Koala Startpage",
   "private": true,
   "scripts": {
-    "build": "node ./js/compile-icons.js && BROWSERSLIST_IGNORE_OLD_DATA=1 tailwindcss -i ./style.src.css -o ./www/style.css --minify && node ./js/compile-js.js && node ./js/version-sw.js",
+    "build": "node ./js/compile-icons.js && tailwindcss -i ./style.src.css -o ./www/style.css --minify && node ./js/compile-js.js && node ./js/version-sw.js",
     "check": "node --check ./script.src.js && node ./scripts/check-startpage.js",
     "check:external": "node ./scripts/check-startpage.js --external",
-    "watch": "BROWSERSLIST_IGNORE_OLD_DATA=1 tailwindcss -i ./style.src.css -o ./www/style.css --watch"
+    "watch": "BROWSERSLIST_IGNORE_OLD_DATA=1 tailwindcss -i ./style.src.css -o ./www/style.css --watch",
+    "releases": "node scripts/build-releases.js"
   },
   "browserslist": [
     ">0.5%",
@@ -16,5 +17,9 @@
   ],
   "devDependencies": {
     "tailwindcss": "^3.4.19"
+  },
+  "overrides": {
+    "nanoid": "^3.3.18",
+    "postcss-selector-parser": "^6.1.5"
   }
 }

@@ -1,193 +1,20 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Datenschutzerklärung / Privacy Policy — Koala Startpage">
-    <meta name="robots" content="noindex, nofollow">
-    <title>Datenschutz — Koala Startpage</title>
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
-    <!-- Font Preloads: critical weights first -->
-    <link rel="preload" href="fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="fonts/inter-600.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="fonts/inter-700.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="fonts/Phosphor.woff2" as="font" type="font/woff2" crossorigin>
-    <!-- Secondary weights -->
-    <link rel="preload" href="fonts/inter-300.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="fonts/inter-500.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="fonts/inter-800.woff2" as="font" type="font/woff2" crossorigin>
-
-    <!-- Custom Styles (Includes compiled local fonts and icons) -->
-    <link rel="stylesheet" href="style.css">
-    <script src="js/lang-init.js" fetchpriority="high"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy — Koala Startpage</title>
+  <meta name="description" content="Die Koala-Startpage-Datenschutzerklärung ist zur zentralen KoalaStuff-Datenschutzerklärung umgezogen.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://koalastuff.net/privacy">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body class="min-h-screen">
-
-    <!-- Fallback for users with JavaScript disabled -->
-    <noscript>
-        <style>
-            body { display: flex; align-items: center; justify-content: center; min-height: 100vh;
-                   background: #09090b; font-family: sans-serif; }
-            .noscript-msg { text-align: center; color: #94a3b8; padding: 2rem; }
-            .noscript-msg h1 { font-size: 1.5rem; color: #e2e8f0; margin-bottom: 0.75rem; }
-        </style>
-        <div class="noscript-msg">
-            <h1><img src="assets/logo-64x64.png" alt="Koala" width="32" height="32" style="vertical-align: middle; margin-right: 0.25em;"> Koala Startpage</h1>
-            <p>Diese Seite benötigt JavaScript zum Laden.<br>This page requires JavaScript to function.</p>
-        </div>
-    </noscript>
-    <div class="bg-mesh" aria-hidden="true">
-        <div class="bg-orb bg-orb--1"></div>
-        <div class="bg-orb bg-orb--2"></div>
-        <div class="bg-orb bg-orb--3"></div>
-        <div class="bg-orb bg-orb--4"></div>
-    </div>
-
-    <!-- Premium Noise Overlay for high-end physical texture -->
-    <svg class="pointer-events-none fixed inset-0 z-50 opacity-[0.015]" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <filter id="noiseFilter">
-            <feTurbulence type="fractalNoise" baseFrequency="0.6" numOctaves="3" stitchTiles="stitch"/>
-        </filter>
-        <rect width="100%" height="100%" filter="url(#noiseFilter)"/>
-    </svg>
-
-    <div class="relative z-10 legal-page">
-        <!-- Top bar: Back link + Language toggle -->
-        <div class="flex items-center justify-between mb-8">
-            <a href="index.html" class="legal-back mb-0" aria-label="Zurück zur Startseite" lang="de">
-                <i class="ph ph-arrow-left"></i>
-                <span lang="de">Zurück zur Startseite</span>
-                <span lang="en">Back to Startpage</span>
-            </a>
-            <div class="lang-toggle rounded-full flex items-center p-0.5 pl-3 gap-2">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5 text-gray-500" aria-hidden="true">
-                    <circle cx="12" cy="12" r="10"></circle>
-                    <line x1="2" y1="12" x2="22" y2="12"></line>
-                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-                </svg>
-                <div class="flex items-center gap-0.5">
-                    <button class="lang-btn px-3 py-1.5 rounded-full text-xs font-medium text-gray-400" id="legal-lang-de" aria-label="Sprache auf Deutsch umstellen">DE</button>
-                    <button class="lang-btn px-3 py-1.5 rounded-full text-xs font-medium text-gray-400" id="legal-lang-en" aria-label="Switch language to English">EN</button>
-                </div>
-            </div>
-        </div>
-
-        <h1>
-            <span lang="de">Datenschutzerklärung</span>
-            <span lang="en">Privacy Policy</span>
-        </h1>
-
-        <!-- 0. Verantwortlicher -->
-        <h2>
-            <span lang="de">Verantwortlicher</span>
-            <span lang="en">Data Controller</span>
-        </h2>
-        <p lang="de">
-            Verantwortlich im Sinne der DSGVO ist der im <a href="https://koalastuff.net/legal">Impressum</a> genannte Betreiber.
-            Rechtsgrundlage für die Datenverarbeitung ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse am sicheren Betrieb der Website).
-        </p>
-        <p lang="en">
-            The data controller under GDPR is the operator named in the <a href="https://koalastuff.net/legal">Legal Notice</a>.
-            The legal basis for data processing is Art. 6(1)(f) GDPR (legitimate interest in the secure operation of the website).
-        </p>
-
-        <!-- 1. Hosting -->
-        <h2>
-            <span lang="de">1. Hosting & Logfiles</span>
-            <span lang="en">1. Hosting & Logfiles</span>
-        </h2>
-        <p lang="de">
-            Diese Seite wird auf einer Hetzner Cloud VPS mit Serverstandort in Helsinki (Finnland) gehostet. Zur Gewährleistung der Stabilität werden standardmäßige Server-Logs
-            (IP-Adresse, Browser-Kennung, Zeitpunkt) erhoben, aber nicht mit Personen verknüpft und nach 7 Tagen automatisch gelöscht.
-        </p>
-        <p lang="en">
-            This site is hosted on a Hetzner Cloud VPS with server location in Helsinki (Finland). To ensure stability, standard server logs (IP address, browser identifier, time)
-            are collected, but not linked to individuals and are automatically deleted after 7 days.
-        </p>
-
-        <!-- 2. External Services -->
-        <h2>
-            <span lang="de">2. Externe Dienste & API-Verbindungen</span>
-            <span lang="en">2. External Services & API Connections</span>
-        </h2>
-        <p lang="de">
-            Diese Webseite wird vollständig autark betrieben. Alle Schriftarten (Google Fonts Inter), Icons (Phosphor Icons) und Stylesheets 
-            werden lokal auf unserem Server gehostet. Es erfolgt beim Laden der Seite <strong>keine</strong> automatische Verbindung zu externen Content Delivery Networks (CDNs).
-        </p>
-        <p lang="en">
-            This website is operated completely independently. All fonts (Google Fonts Inter), icons (Phosphor Icons), and stylesheets 
-            are hosted locally on our own server. When loading the page, <strong>no</strong> automatic connection is made to external Content Delivery Networks (CDNs).
-        </p>
-        <p lang="de" style="margin-top: 0.75rem;">
-            Zur dynamischen Darstellung der Softwareversionen im Dashboard lädt Ihr Browser asynchron Daten über folgende offizielle Programmierschnittstelle (API) nach:
-        </p>
-        <p lang="en" style="margin-top: 0.75rem;">
-            To dynamically display software versions in the dashboard, your browser asynchronously fetches data via the following official programming interface (API):
-        </p>
-        <ul class="list-disc list-inside ml-4 font-mono text-sm">
-            <li><strong>GitHub REST API</strong> — <code class="text-indigo-400">api.github.com</code></li>
-        </ul>
-        <p lang="de" style="margin-top: 0.75rem;">
-            Dabei wird Ihre IP-Adresse an GitHub (GitHub Inc., USA) übermittelt. Es gelten die Datenschutzrichtlinien von GitHub.
-        </p>
-        <p lang="en" style="margin-top: 0.75rem;">
-            When doing so, your IP address is transmitted to GitHub (GitHub Inc., USA). GitHub's privacy policy applies.
-        </p>
-
-        <!-- 3. Local Storage -->
-        <h2>
-            <span lang="de">3. Lokale Speicherung</span>
-            <span lang="en">3. Local Storage</span>
-        </h2>
-        <p lang="de">
-            Die Seite speichert Ihre Sprachpräferenz (DE/EN), Ihre Design-Theme-Auswahl und Ihre Suchmaschinen-Einstellung
-            sowie temporäre Caches der GitHub-Release- und Wetterdaten im <code class="text-indigo-400">localStorage</code>
-            Ihres Browsers. Diese Daten verlassen Ihr Gerät nicht und können jederzeit über die Browser-Einstellungen gelöscht werden.
-        </p>
-        <p lang="en">
-            The site stores your language preference (DE/EN), your design theme selection, and your search engine preference,
-            as well as temporary caches of GitHub release and weather data, in your browser's <code class="text-indigo-400">localStorage</code>.
-            This data never leaves your device and can be deleted at any time via your browser settings.
-        </p>
-
-        <!-- 4. Cookies -->
-        <h2>
-            <span lang="de">4. Cookies</span>
-            <span lang="en">4. Cookies</span>
-        </h2>
-        <p lang="de">Diese Webseite verwendet keine Cookies.</p>
-        <p lang="en">This website does not use any cookies.</p>
-
-        <!-- 5. Tracking -->
-        <h2>
-            <span lang="de">5. Kein Tracking</span>
-            <span lang="en">5. No Tracking</span>
-        </h2>
-        <p lang="de">
-            KoalaStuff verzichtet bewusst auf Analyse-Tools, Tracking-Cookies oder Werbenetzwerke.
-        </p>
-        <p lang="en">
-            KoalaStuff deliberately avoids analytics tools, tracking cookies, or advertising networks.
-        </p>
-
-        <!-- 6. Your Rights -->
-        <h2>
-            <span lang="de">6. Ihre Rechte</span>
-            <span lang="en">6. Your Rights</span>
-        </h2>
-        <p lang="de">
-            Sie haben das Recht auf Auskunft, Berichtigung oder Löschung Ihrer Daten.
-            Da wir jedoch keine personenbezogenen Daten dauerhaft speichern, ist eine Zuordnung zu Ihrer Person in der Regel technisch nicht möglich.
-        </p>
-        <p lang="en">
-            You have the right to information, correction, or deletion of your data.
-            However, since we do not store any personal data permanently, linking data to your person is technically impossible in most cases.
-        </p>
-        <p lang="de">Kontakt bei Fragen: <span class="email-trigger text-indigo-400 cursor-pointer underline hover:text-indigo-300 transition-colors" role="button" tabindex="0" data-user="admin" data-domain="koalastuff.net">[E-Mail anzeigen]</span></p>
-        <p lang="en">Contact for questions: <span class="email-trigger text-indigo-400 cursor-pointer underline hover:text-indigo-300 transition-colors" role="button" tabindex="0" data-user="admin" data-domain="koalastuff.net">[Show Email]</span></p>
-    </div>
-
-    <script src="js/legal.js" defer></script>
+  <main class="legal-page">
+    <h1><span lang="de">Datenschutz umgezogen</span><span lang="en">Privacy policy moved</span></h1>
+    <p lang="de">Die Datenschutzerklärung ist jetzt unter der zentralen KoalaStuff-Adresse verfügbar.</p>
+    <p lang="en">The privacy policy is now available at the central KoalaStuff address.</p>
+    <p><a href="https://koalastuff.net/privacy">https://koalastuff.net/privacy</a></p>
+  </main>
 </body>
 </html>

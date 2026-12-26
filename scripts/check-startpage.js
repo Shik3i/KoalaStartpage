@@ -63,7 +63,7 @@ async function checkExternalRepositories(repositories) {
   const publicRepos = await getJson('https://api.github.com/users/Shik3i/repos?per_page=100&sort=full_name');
   if (!publicRepos) return;
   const publicKoala = publicRepos
-    .filter((repo) => !repo.fork && /^Koala/i.test(repo.name))
+    .filter((repo) => !repo.fork && !repo.archived && repo.size > 0 && /^Koala/i.test(repo.name))
     .map((repo) => repo.full_name)
     .sort();
   const tracked = new Set(repositories.map((repo) => repo.repo));
@@ -77,7 +77,7 @@ assertUnique(repositories, 'repo');
 assertUnique(repositories, 'displayName');
 
 for (const repo of repositories) {
-  if (!['release', 'package', 'commit'].includes(repo.type)) {
+  if (!['release', 'tags', 'commit'].includes(repo.type)) {
     fail(`unsupported tracker type for ${repo.displayName}: ${repo.type}`);
   }
 }
