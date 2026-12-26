@@ -1,4 +1,4 @@
-const CACHE_NAME = 'koala-startpage-v202612261907';
+const CACHE_NAME = 'koala-startpage-v202612261909';
 const ASSETS = [
   './',
   './index.html',
