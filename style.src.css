@@ -3,6 +3,7 @@
 /* NOTE: The .ph base class (font-family binding) lives BELOW this block and is NOT auto-generated. */
 .ph-arrow-up-right:before { content: "\e092"; }
 .ph-arrows-left-right:before { content: "\e0a0"; }
+.ph-camera:before { content: "\e10e"; }
 .ph-castle-turret:before { content: "\e9d0"; }
 .ph-chart-line:before { content: "\e154"; }
 .ph-cloud-arrow-up:before { content: "\e1ae"; }
