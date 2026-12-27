@@ -16,7 +16,7 @@
     "not dead"
   ],
   "devDependencies": {
-    "tailwindcss": "^3.4.19"
+    "tailwindcss": "^4.3.5"
   },
   "overrides": {
     "nanoid": "^3.3.18",
