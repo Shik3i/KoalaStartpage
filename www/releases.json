@@ -3,14 +3,21 @@
   "displayName": "KoalaChat",
   "tag": "Latest Commit",
   "url": "https://github.com/Shik3i/KoalaChat/commits",
-  "date": "2026-12-27T13:00:07Z",
+  "date": "2026-12-27T18:03:43Z",
   "status": "ok"
  },
  {
   "displayName": "KoalaParty",
-  "tag": "v0.19.0",
-  "url": "https://github.com/Shik3i/KoalaParty/releases/tag/v0.19.0",
-  "date": "2026-12-27T11:29:25Z",
+  "tag": "v0.19.1",
+  "url": "https://github.com/Shik3i/KoalaParty/releases/tag/v0.19.1",
+  "date": "2026-12-27T14:36:39Z",
+  "status": "ok"
+ },
+ {
+  "displayName": "KoalaSync",
+  "tag": "v3.6.0",
+  "url": "https://github.com/Shik3i/KoalaSync/releases/tag/v3.6.0",
+  "date": "2026-12-27T14:34:57Z",
   "status": "ok"
  },
  {
@@ -144,13 +151,6 @@
   "tag": "android-v0.11.11",
   "url": "https://github.com/Shik3i/KoalaCast/releases/tag/android-v0.11.11",
   "date": "2026-12-05T08:39:58Z",
-  "status": "ok"
- },
- {
-  "displayName": "KoalaSync",
-  "tag": "v3.5.0",
-  "url": "https://github.com/Shik3i/KoalaSync/releases/tag/v3.5.0",
-  "date": "2026-11-20T02:12:35Z",
   "status": "ok"
  },
  {
