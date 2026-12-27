@@ -3,7 +3,21 @@
   "displayName": "KoalaChat",
   "tag": "Latest Commit",
   "url": "https://github.com/Shik3i/KoalaChat/commits",
-  "date": "2026-12-26T19:53:31Z",
+  "date": "2026-12-27T13:00:07Z",
+  "status": "ok"
+ },
+ {
+  "displayName": "KoalaParty",
+  "tag": "v0.19.0",
+  "url": "https://github.com/Shik3i/KoalaParty/releases/tag/v0.19.0",
+  "date": "2026-12-27T11:29:25Z",
+  "status": "ok"
+ },
+ {
+  "displayName": "KoalaTrade",
+  "tag": "Latest Commit",
+  "url": "https://github.com/Shik3i/KoalaTrade/commits",
+  "date": "2026-12-27T08:15:42Z",
   "status": "ok"
  },
  {
@@ -53,13 +67,6 @@
   "tag": "v1.5.18",
   "url": "https://github.com/Shik3i/KoalaData/releases",
   "date": "2026-12-23T08:15:53Z",
-  "status": "ok"
- },
- {
-  "displayName": "KoalaTrade",
-  "tag": "Latest Commit",
-  "url": "https://github.com/Shik3i/KoalaTrade/commits",
-  "date": "2026-12-20T08:15:58Z",
   "status": "ok"
  },
  {
@@ -130,13 +137,6 @@
   "tag": "v1.13.14",
   "url": "https://github.com/Shik3i/KoalaSnippets/releases",
   "date": "2026-12-07T08:16:39Z",
-  "status": "ok"
- },
- {
-  "displayName": "KoalaParty",
-  "tag": "v0.18.2",
-  "url": "https://github.com/Shik3i/KoalaParty/releases/tag/v0.18.2",
-  "date": "2026-12-06T08:52:56Z",
   "status": "ok"
  },
  {
