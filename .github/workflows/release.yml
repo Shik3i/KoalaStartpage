@@ -7,6 +7,8 @@ on:
 
 permissions:
   contents: write
+  id-token: write
+  attestations: write
 
 jobs:
   release:
@@ -19,6 +21,11 @@ jobs:
       - name: Create ZIP of www folder
         run: |
           zip -r koala-startpage.zip www
+
+      - name: Attest build provenance
+        uses: actions/attest-build-provenance@v4
+        with:
+          subject-path: koala-startpage.zip
 
       - name: Create GitHub Release
         env:

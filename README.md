@@ -220,6 +220,16 @@ No build commands, no server restarts, no npm install. The optimized files in `w
 
 For the complete production server configuration including compression, aggressive caching, A+ security headers, and the Open-Meteo weather reverse proxy, see [CADDYFILE.md](CADDYFILE.md).
 
+### Release Verification
+
+Release ZIPs carry a signed [artifact attestation](https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations) that ties the download to this repository and the workflow that built it:
+
+```bash
+gh attestation verify koala-startpage.zip -R Shik3i/KoalaStartpage
+```
+
+Older releases were published without an attestation.
+
 ---
 
 ## 🔒 Privacy & Legal
