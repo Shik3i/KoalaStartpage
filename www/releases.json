@@ -1,5 +1,12 @@
 [
  {
+  "displayName": "KoalaChat",
+  "tag": "Latest Commit",
+  "url": "https://github.com/Shik3i/KoalaChat/commits",
+  "date": "2026-12-30T01:01:05Z",
+  "status": "ok"
+ },
+ {
   "displayName": "KoalaWeb",
   "tag": "v3.0.8",
   "url": "https://github.com/Shik3i/Antigrav/releases",
@@ -31,13 +38,6 @@
   "displayName": "KoalaNotes",
   "tag": "Latest Commit",
   "url": "https://github.com/Shik3i/KoalaNotes/commits",
-  "date": "2026-12-29T19:09:06Z",
-  "status": "ok"
- },
- {
-  "displayName": "KoalaChat",
-  "tag": "Latest Commit",
-  "url": "https://github.com/Shik3i/KoalaChat/commits",
   "date": "2026-12-29T19:09:06Z",
   "status": "ok"
  },
