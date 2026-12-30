@@ -3,7 +3,14 @@
   "displayName": "KoalaChat",
   "tag": "Latest Commit",
   "url": "https://github.com/Shik3i/KoalaChat/commits",
-  "date": "2026-12-30T01:01:05Z",
+  "date": "2026-12-30T18:02:35Z",
+  "status": "ok"
+ },
+ {
+  "displayName": "KoalaData",
+  "tag": "v1.5.20",
+  "url": "https://github.com/Shik3i/KoalaData/releases",
+  "date": "2026-12-30T08:16:01Z",
   "status": "ok"
  },
  {
@@ -17,13 +24,6 @@
   "displayName": "KoalaSnippets",
   "tag": "v1.13.14",
   "url": "https://github.com/Shik3i/KoalaSnippets/releases",
-  "date": "2026-12-29T19:09:06Z",
-  "status": "ok"
- },
- {
-  "displayName": "KoalaData",
-  "tag": "v1.5.20",
-  "url": "https://github.com/Shik3i/KoalaData/releases",
   "date": "2026-12-29T19:09:06Z",
   "status": "ok"
  },
